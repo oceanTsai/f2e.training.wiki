@@ -18,6 +18,9 @@ Welcome to the f2e.training wiki!
 > 1. [design-patterns](https://www.dofactory.com/javascript/design-patterns)
 - security
 > 1. [security](https://security.snyk.io/vuln/npm)
+- t
+> 1. [zsh](https://medium.com/statementdog-engineering/prettify-your-zsh-command-line-prompt-3ca2acc967f)
+> 1. [ohmyz.sh](https://ohmyz.sh/)
 
 
 
