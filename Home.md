@@ -1,8 +1,11 @@
 Welcome to the f2e.training wiki!
 
-- [版號規則](https://semver.org/)
-- [package.json](https://docs.npmjs.com/cli/v8/configuring-npm/package-json/)
-- [markdown](https://markdown.tw/#p)
+- 版號規則
+> 1. [semver](https://semver.org/)
+- package.json
+> 1. [package-json](https://docs.npmjs.com/cli/v8/configuring-npm/package-json/)
+- markdown
+> 1. [markdown](https://markdown.tw/#p)
 - Package Names
 > 1. [java package names](https://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html)
 > 2. [naming rules for java](https://developpaper.com/naming-rules-for-java-packages/)
