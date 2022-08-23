@@ -15,7 +15,7 @@ Welcome to the f2e.training wiki!
 > 1. [jsguide](https://google.github.io/styleguide/jsguide.html)
 > 2. [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
 - design-patterns
- 1. [design-patterns](https://www.dofactory.com/javascript/design-patterns)
+> 1. [design-patterns](https://www.dofactory.com/javascript/design-patterns)
 
 
 
