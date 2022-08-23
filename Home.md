@@ -23,6 +23,7 @@ Welcome to the f2e.training wiki!
 > 1. [ohmyz.sh](https://ohmyz.sh/)
 - mac native term
 > 1. [solarized](https://ethanschoonover.com/solarized/)
-
+- open api
+> 1. [swagger editor](https://editor.swagger.io/)
 
 
