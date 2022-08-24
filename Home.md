@@ -46,3 +46,4 @@ Welcome to the f2e.training wiki!
 > 3. [Just-in-time compilation](https://en.wikipedia.org/wiki/Just-in-time_compilation)
 > 4. [Ignition: V8 Interpreter](https://docs.google.com/document/d/11T2CRex9hXxoJwbYqVQ32yIPMh0uouUZLdyrtmMoL44/edit#)
 > 5. [【译】Ignition：V8解释器](https://zhuanlan.zhihu.com/p/41496446)
+> 6. [《Chrome V8源码》26.Bytecode Handler，字节码的核心](https://zhuanlan.zhihu.com/p/438600816)
