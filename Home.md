@@ -52,4 +52,4 @@ Welcome to the f2e.training wiki!
 
 
 **有趣的文章**
-[從 V8 bytecode 探討 let 與 var 的效能問題](https://blog.huli.tw/2020/02/20/let-vs-var-bytecode/)
+- [從 V8 bytecode 探討 let 與 var 的效能問題](https://blog.huli.tw/2020/02/20/let-vs-var-bytecode/)
