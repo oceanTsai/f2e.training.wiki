@@ -32,6 +32,8 @@ Welcome to the f2e.training wiki!
 > 1. [a11y](https://www.a11yproject.com/checklist/)
 - refactoring
 > 1. [refactoring](https://refactoring.guru/refactoring)
-- refactoring
+- design-patterns
 > 1. [design-patterns 1](https://refactoring.guru/design-patterns/catalog)
 > 2. [design-patterns 2](https://www.dofactory.com/javascript/design-patterns)
+- AST
+> 1. [abstract-syntax-trees](https://www.twilio.com/blog/abstract-syntax-trees)
