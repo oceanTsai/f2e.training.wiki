@@ -47,3 +47,9 @@ Welcome to the f2e.training wiki!
 > 4. [Ignition: V8 Interpreter](https://docs.google.com/document/d/11T2CRex9hXxoJwbYqVQ32yIPMh0uouUZLdyrtmMoL44/edit#)
 > 5. [【译】Ignition：V8解释器](https://zhuanlan.zhihu.com/p/41496446)
 > 6. [《Chrome V8源码》26.Bytecode Handler，字节码的核心](https://zhuanlan.zhihu.com/p/438600816)
+
+
+
+
+**有趣的文章**
+[從 V8 bytecode 探討 let 與 var 的效能問題](https://blog.huli.tw/2020/02/20/let-vs-var-bytecode/)
