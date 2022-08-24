@@ -27,5 +27,7 @@ Welcome to the f2e.training wiki!
 > 1. [swagger editor](https://editor.swagger.io/)
 - a11y
 > 1. [a11y](https://www.a11yproject.com/checklist/)
-
-
+- refactoring
+> 1. [refactoring](https://refactoring.guru/refactoring)
+- refactoring
+> 1. [design-patterns](https://refactoring.guru/design-patterns/catalog)
