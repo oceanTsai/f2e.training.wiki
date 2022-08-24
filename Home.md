@@ -37,3 +37,5 @@ Welcome to the f2e.training wiki!
 > 2. [design-patterns 2](https://www.dofactory.com/javascript/design-patterns)
 - AST
 > 1. [abstract-syntax-trees](https://www.twilio.com/blog/abstract-syntax-trees)
+- ByteCode
+> 1. [Understanding V8’s Bytecode](https://medium.com/dailyjs/understanding-v8s-bytecode-317d46c94775)
