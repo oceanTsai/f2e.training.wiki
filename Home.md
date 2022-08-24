@@ -39,4 +39,9 @@ Welcome to the f2e.training wiki!
 > 1. [abstract-syntax-trees](https://www.twilio.com/blog/abstract-syntax-trees)
 - ByteCode
 > 1. [Understanding V8’s Bytecode](https://medium.com/dailyjs/understanding-v8s-bytecode-317d46c94775)
-> 1. [理解 V8 的字节码「译」](https://zhuanlan.zhihu.com/p/28590489)
+> 2. [理解 V8 的字节码「译」](https://zhuanlan.zhihu.com/p/28590489)
+- V8
+> 1. [v8 document](https://v8.dev/docs/ignition)
+> 2. [Firing up the Ignition interpreter](https://v8.dev/blog/ignition-interpreter)
+> 3. [Just-in-time compilation](https://en.wikipedia.org/wiki/Just-in-time_compilation)
+> 4. [Ignition: V8 Interpreter](https://docs.google.com/document/d/11T2CRex9hXxoJwbYqVQ32yIPMh0uouUZLdyrtmMoL44/edit#)
