@@ -6,6 +6,8 @@ Welcome to the f2e.training wiki!
 > 1. [package-json](https://docs.npmjs.com/cli/v8/configuring-npm/package-json/)
 - markdown
 > 1. [markdown](https://markdown.tw/#p)
+> 2. [mermaid](https://mermaid-js.github.io/mermaid/#/classDiagram?id=configuration)
+> 3. [github 高級格式](https://docs.github.com/cn/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
 - Package Names
 > 1. [java package names](https://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html)
 > 2. [naming rules for java](https://developpaper.com/naming-rules-for-java-packages/)
@@ -14,8 +16,6 @@ Welcome to the f2e.training wiki!
 - javascript guide
 > 1. [jsguide](https://google.github.io/styleguide/jsguide.html)
 > 2. [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
-- design-patterns
-> 1. [design-patterns](https://www.dofactory.com/javascript/design-patterns)
 - security
 > 1. [security](https://security.snyk.io/vuln/npm)
 - ITerm
@@ -30,4 +30,5 @@ Welcome to the f2e.training wiki!
 - refactoring
 > 1. [refactoring](https://refactoring.guru/refactoring)
 - refactoring
-> 1. [design-patterns](https://refactoring.guru/design-patterns/catalog)
+> 1. [design-patterns 1](https://refactoring.guru/design-patterns/catalog)
+> 2. [design-patterns 2](https://www.dofactory.com/javascript/design-patterns)
