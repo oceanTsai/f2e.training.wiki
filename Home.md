@@ -4,6 +4,9 @@ Welcome to the f2e.training wiki!
 > 1. [semver](https://semver.org/)
 - package.json
 > 1. [package-json](https://docs.npmjs.com/cli/v8/configuring-npm/package-json/)
+- git commit 
+> 1. [How to Write a Git Commit Message](https://cbea.ms/git-commit/)
+> 2. [如何寫一個git commit 訊息](https://blog.louie.lu/2017/03/21/%E5%A6%82%E4%BD%95%E5%AF%AB%E4%B8%80%E5%80%8B-git-commit-message/)
 - markdown
 > 1. [markdown](https://markdown.tw/#p)
 > 2. [mermaid](https://mermaid-js.github.io/mermaid/#/classDiagram?id=configuration)
