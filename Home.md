@@ -8,7 +8,9 @@ Welcome to the f2e.training wiki!
 > 1. [How to Write a Git Commit Message](https://cbea.ms/git-commit/)
 > 2. [如何寫一個git commit 訊息](https://blog.louie.lu/2017/03/21/%E5%A6%82%E4%BD%95%E5%AF%AB%E4%B8%80%E5%80%8B-git-commit-message/)
 > 3. [angular commit-convention](https://github.com/conventional-changelog/conventional-changelog/tree/master/packages/conventional-changelog-angular) // 主流
-> 4. [vue commit-convention](https://github.com/vuejs/core/blob/main/.github/commit-convention.md)> 5. [react commit-convention](https://github.com/ubilabs/react-geosuggest/blob/master/CONVENTIONS.md)
+> 4. [vue commit-convention](https://github.com/vuejs/core/blob/main/.github/commit-convention.md)
+> 5. [react commit-convention](https://github.com/ubilabs/react-geosuggest/blob/master/CONVENTIONS.md)
+
 - markdown
 > 1. [markdown](https://markdown.tw/#p)
 > 2. [mermaid](https://mermaid-js.github.io/mermaid/#/classDiagram?id=configuration)
