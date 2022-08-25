@@ -57,7 +57,8 @@ Welcome to the f2e.training wiki!
 > - [【译】Ignition：V8解释器](https://zhuanlan.zhihu.com/p/41496446)
 > - [《Chrome V8源码》26.Bytecode Handler，字节码的核心](https://zhuanlan.zhihu.com/p/438600816)
 
-
+- 演算法
+> - [師範大學 演算法筆記](https://web.ntnu.edu.tw/~algo/)
 
 
 **有趣的文章**
