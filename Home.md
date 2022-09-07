@@ -60,6 +60,8 @@ Welcome to the f2e.training wiki!
 - 演算法
 > - [師範大學 演算法筆記](https://web.ntnu.edu.tw/~algo/)
 
+- 效能測試
+> - [jsbench](https://jsbench.me/)
 
 **有趣的文章**
 - [從 V8 bytecode 探討 let 與 var 的效能問題](https://blog.huli.tw/2020/02/20/let-vs-var-bytecode/)
