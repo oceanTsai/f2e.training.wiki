@@ -23,7 +23,7 @@ Welcome to the f2e.training wiki!
 
 - Naming Conventions
 >- [oracle namingconventions](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
-
+>- [google jsguide](https://google.github.io/styleguide/jsguide.html#naming)
 - [wireframe、mockup、prototype](https://www.sketch.com/blog/2022/04/08/wireframe-vs-mockup-vs-prototype/)
 
 - javascript guide
