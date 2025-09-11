@@ -1,4 +1,4 @@
-# 🚀 macOS 安裝 mise 文件
+# 🚀 macOS 安裝 mise
 
 ## 1. 前置需求
 - macOS (建議最新版本)  
