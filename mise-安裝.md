@@ -34,6 +34,15 @@ mise --version
 eval "$(mise activate zsh)"
 ```
 
+如果你想有終端機自動補全名命令功能
+```bash
+if type mise > /dev/null; then
+  eval "$(mise activate zsh)"
+  eval "$(mise completion zsh)"
+fi
+```
+
+
 然後重新載入：
 ```bash
 source ~/.zshrc
