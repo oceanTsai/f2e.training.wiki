@@ -42,6 +42,13 @@ if type mise > /dev/null; then
 fi
 ```
 
+如果你沒有 zsh 是原生終端機
+於終端機中輸入以下，會幫你載 .bashrc 中建立
+```bash
+echo 'eval "$(mise activate bash)"' >> ~/.bashrc
+
+```
+
 
 然後重新載入：
 ```bash
